@@ -138,22 +138,22 @@ window.NEXUS_PRODUCTS = [
   },
   {
     id: "cashcount",
-    name: "CashCount App",
-    tag: "Finance & Retail Utility",
-    status: "In Review",
-    statusClass: "status-soon",
-    description: "Smart cash drawer & denomination calculator for cashiers, retail counters, and merchants. Instant tally for all Indian notes (₹1000 to ₹10) and coins with day-end summary.",
+    name: "CashCount — Smart Money Counting App",
+    tag: "Android App • Cash Denomination & Counter",
+    status: "Available",
+    statusClass: "status-available",
+    description: "Simple and easy-to-use money counting app for Indian shopkeepers, retailers, and cashiers. Count notes and coins instantly, calculate totals, and save daily history 100% offline.",
     highlights: [
-      "Instant currency denomination calculator (₹1 to ₹1000)",
-      "Daily closing balance & register discrepancy check",
-      "One-tap quick tally with dedicated keypad",
-      "100% offline calculation with local transaction log"
+      "Now available on Google Play Store (Android App)",
+      "All Indian Currency Notes (₹10–₹1000) & Coins (₹1–₹10)",
+      "Instant Total Calculation & Rapid +1 Tallying",
+      "Daily History & Offline Records — Zero Login Needed"
     ],
-    link: "#contact",
-    ctaText: "Request Early Access",
-    secondaryLink: "#contact",
-    secondaryCtaText: "Get Notified on Launch",
-    image: "assets/cashcount-preview.png?v=2"
+    link: "https://play.google.com/store/apps/details?id=com.shivshambhu.cashcount&hl=en",
+    ctaText: "Google Play Store",
+    secondaryLink: "cashcount.html",
+    secondaryCtaText: "Explore CashCount",
+    image: "assets/cashcount-app-dashboard.png"
   },
   {
     id: "upcoming",
