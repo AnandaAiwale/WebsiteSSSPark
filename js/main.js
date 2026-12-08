@@ -531,6 +531,8 @@
           prefillText = "Hi Shivshambhu Software team,\n\nI would like to request a demo and feature details for the Medical Store Desktop Application.\n\nStore Name:\nCity:\nPhone:";
         } else if (type === "cashcount") {
           prefillText = "Hi Shivshambhu Software team,\n\nI have a question or inquiry regarding the CashCount Android App.\n\nName:\nCity:\nPhone:";
+        } else if (type === "atozlearn") {
+          prefillText = "Hi Shivshambhu Software team,\n\nI have a question or feedback regarding the free AtoZLearn Kids Learning App.\n\nName:\nCity:\nPhone:";
         } else if (type === "custom") {
           prefillText = "Hi Shivshambhu Software team,\n\nI would like to discuss a custom software project for our business.\n\nProject Overview:";
         }

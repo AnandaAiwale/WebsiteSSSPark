@@ -1101,7 +1101,11 @@ code {
 .preview-cashcount {
   background: radial-gradient(120% 120% at 50% 15%, #1e3a8a 0%, #0c1427 100%);
 }
-.preview-cashcount img {
+.preview-atozlearn {
+  background: radial-gradient(120% 120% at 50% 15%, #1d75d8 0%, #1e3a8a 100%);
+}
+.preview-cashcount img,
+.preview-atozlearn img {
   object-fit: contain;
   max-height: 94%;
   padding: 0.4rem;
@@ -1449,7 +1453,8 @@ code {
 .more-prod-media.preview-hotel-app,
 .more-prod-media.preview-footwear,
 .more-prod-media.preview-ssspark,
-.more-prod-media.preview-cashcount {
+.more-prod-media.preview-cashcount,
+.more-prod-media.preview-atozlearn {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1464,11 +1469,16 @@ code {
   background: radial-gradient(120% 120% at 50% 15%, #1e3a8a 0%, #0c1427 100%);
 }
 
+.more-prod-media.preview-atozlearn {
+  background: radial-gradient(120% 120% at 50% 15%, #1d75d8 0%, #1e3a8a 100%);
+}
+
 .more-prod-media.preview-shop-manage img,
 .more-prod-media.preview-hotel-app img,
 .more-prod-media.preview-footwear img,
 .more-prod-media.preview-ssspark img,
-.more-prod-media.preview-cashcount img {
+.more-prod-media.preview-cashcount img,
+.more-prod-media.preview-atozlearn img {
   width: auto;
   max-width: 90%;
   max-height: 90%;
@@ -1478,7 +1488,8 @@ code {
 
 .more-prod-media.preview-hotel-app img,
 .more-prod-media.preview-ssspark img,
-.more-prod-media.preview-cashcount img {
+.more-prod-media.preview-cashcount img,
+.more-prod-media.preview-atozlearn img {
   filter: drop-shadow(0 6px 14px rgba(15, 23, 42, 0.35));
 }
 

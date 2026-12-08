@@ -156,6 +156,25 @@ window.NEXUS_PRODUCTS = [
     image: "assets/cashcount-app-dashboard.png"
   },
   {
+    id: "atozlearn",
+    name: "AtoZLearn — Fun Learning App for Kids",
+    tag: "Free Android App • Kids Education (Ages 3+)",
+    status: "Free App",
+    statusClass: "status-available",
+    description: "Free educational app that helps young children aged 3 and up learn English A to Z, Marathi letters, counting, addition, subtraction, spelling, colors, and shapes through colorful pictures and simple games.",
+    highlights: [
+      "100% Free Educational App on Google Play Store",
+      "English Alphabets A–Z, Spelling & Short Phrases",
+      "Numbers, Counting, Addition & Subtraction Games",
+      "Marathi Letters & Words plus Colors & Shapes"
+    ],
+    link: "https://play.google.com/store/apps/details?id=com.shivshambhu.atozlearn&hl=en_IN",
+    ctaText: "Download Free on Google Play",
+    secondaryLink: "atozlearn.html",
+    secondaryCtaText: "Explore AtoZLearn",
+    image: "assets/atozlearn-app-dashboard.jpg"
+  },
+  {
     id: "upcoming",
     name: "Custom Enterprise & Upcoming Products",
     tag: "Innovation Pipeline",
