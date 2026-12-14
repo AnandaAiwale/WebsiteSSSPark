@@ -1086,6 +1086,9 @@ code {
 .preview-hotel-desktop {
   background: radial-gradient(circle at 50% 50%, #fff7ed 0%, #ffedd5 70%, #fed7aa 100%);
 }
+.preview-hardwarepro {
+  background: radial-gradient(circle at 50% 50%, #fffbeb 0%, #fef3c7 70%, #fde68a 100%);
+}
 .preview-hotel-app {
   background: radial-gradient(circle at 50% 50%, #fef3c7 0%, #fde68a 70%, #fcd34d 100%);
 }
@@ -1131,6 +1134,7 @@ code {
 /* Desktop Application Cards — Full, Crisp, Uncropped Showcase */
 .preview-biometric img,
 .preview-hotel-desktop img,
+.preview-hardwarepro img,
 .preview-medical img,
 .preview-labs img {
   object-fit: contain;

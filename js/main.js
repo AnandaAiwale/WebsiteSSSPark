@@ -533,6 +533,8 @@
           prefillText = "Hi Shivshambhu Software team,\n\nI have a question or inquiry regarding the CashCount Android App.\n\nName:\nCity:\nPhone:";
         } else if (type === "atozlearn") {
           prefillText = "Hi Shivshambhu Software team,\n\nI have a question or feedback regarding the free AtoZLearn Kids Learning App.\n\nName:\nCity:\nPhone:";
+        } else if (type === "hardwarepro") {
+          prefillText = "Hi Shivshambhu Software team,\n\nI would like to inquire about a License Key / support for HardwarePro (Hardware & Plumbing Shop Management Software).\n\nShop Name:\nCity:\nPhone:";
         } else if (type === "custom") {
           prefillText = "Hi Shivshambhu Software team,\n\nI would like to discuss a custom software project for our business.\n\nProject Overview:";
         }

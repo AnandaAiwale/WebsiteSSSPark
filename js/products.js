@@ -61,6 +61,25 @@ window.NEXUS_PRODUCTS = [
     image: "assets/hotel-desktop-preview.jpg"
   },
   {
+    id: "hardwarepro",
+    name: "HardwarePro — Hardware & Plumbing Shop Software",
+    tag: "Windows Desktop App • 10-Day Free Trial",
+    status: "Available",
+    statusClass: "status-available",
+    description: "Easy-to-use 100% offline Windows desktop software for hardware and plumbing shops. Manage billing, unlimited products, purchases, customers, suppliers, expenses, and GST invoices (A4/A5/80mm/58mm).",
+    highlights: [
+      "10-Day Free Trial from first opening — no payment upfront",
+      "Smart billing with barcode scan, Cash/UPI/Card/Bank & credit tracking",
+      "Supports A4, A5, 80mm & 58mm thermal printing + English/Hindi/Marathi",
+      "100% offline local data storage with USB/file backup & restore"
+    ],
+    link: "hardwarepro.html",
+    ctaText: "Explore HardwarePro",
+    secondaryLink: "https://drive.google.com/file/d/1pD3kLWbQ_SD4H4_TP3LbVjLXso1cuTUZ/view?usp=drive_link",
+    secondaryCtaText: "Download Setup (.EXE)",
+    image: "assets/hardwarepro-dashboard.jpg"
+  },
+  {
     id: "hotel-billing-app",
     name: "Hotel Billing Software (Android App)",
     tag: "Android Restaurant POS & Billing",
