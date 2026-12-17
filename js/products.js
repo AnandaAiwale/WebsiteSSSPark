@@ -194,6 +194,25 @@ window.NEXUS_PRODUCTS = [
     image: "assets/atozlearn-app-dashboard.jpg"
   },
   {
+    id: "vtov",
+    name: "VtoV — Speak, Translate & Call Across Indian Languages",
+    tag: "Free Android App • Translator & Voice Calling",
+    status: "Free App",
+    statusClass: "status-available",
+    description: "Free, privacy-first Android app for real-time voice translation, two-way conversation, camera & photo OCR, offline language packs, and hands-free voice calling in Marathi, Hindi, and English.",
+    highlights: [
+      "100% Free on Google Play Store (v1.2.0, Android 7.0+)",
+      "Supports 10 Indian Languages (8 with Offline & Online packs)",
+      "Hands-free voice calling in Marathi, Hindi & English",
+      "Zero sign-up, on-device contact matching & no background listening"
+    ],
+    link: "https://play.google.com/store/apps/details?id=shivshambhusoftware.vtov.translate",
+    ctaText: "Download Free on Google Play",
+    secondaryLink: "vtov.html",
+    secondaryCtaText: "Explore VtoV",
+    image: "assets/vtov-app-dashboard.png"
+  },
+  {
     id: "upcoming",
     name: "Custom Enterprise & Upcoming Products",
     tag: "Innovation Pipeline",
