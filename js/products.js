@@ -137,6 +137,25 @@ window.NEXUS_PRODUCTS = [
     image: "assets/footwear-preview.svg"
   },
   {
+    id: "footwear-desktop",
+    name: "Footwear Shop Manager (Desktop POS)",
+    tag: "Desktop POS • Laptop & Counter PC",
+    status: "Available",
+    statusClass: "status-available",
+    description: "Complete desktop POS billing, pair stock inventory, Big A4 PDF & 58mm/80mm thermal printing, dynamic UPI QR, WhatsApp sharing, and Cloud Sync for footwear stores on laptop & desktop machines.",
+    highlights: [
+      "Full desktop POS built for footwear counters & showrooms",
+      "Print Thermal Receipt (LAN/USB), Print Big A4 Bill, Save A4 PDF & Share on WhatsApp",
+      "Admin PIN roles, Cloud Sync + JSON local backup & 3 languages (EN/MR/HI)",
+      "Same 7-Day Free Trial & affordable plans starting ₹299/mo"
+    ],
+    link: "footwear-desktop.html",
+    ctaText: "Explore Software",
+    secondaryLink: "https://drive.google.com/file/d/1rFd0EPL3UzgnDSfAbnl8sjQNdTfuUwWI/view?usp=drive_link",
+    secondaryCtaText: "Download Desktop",
+    image: "assets/footwear-desktop-dashboard.jpg"
+  },
+  {
     id: "medical-store",
     name: "Medical Store Desktop Application",
     tag: "Enterprise Desktop ERP",

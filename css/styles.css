@@ -1098,6 +1098,9 @@ code {
 .preview-footwear {
   background: radial-gradient(circle at 50% 50%, #f5f3ff 0%, #ede9fe 70%, #ddd6fe 100%);
 }
+.preview-footwear-desktop {
+  background: radial-gradient(circle at 50% 50%, #eff6ff 0%, #e0e7ff 70%, #c7d2fe 100%);
+}
 .preview-medical {
   background: radial-gradient(circle at 50% 50%, #0f172a 0%, #090d16 100%);
 }
@@ -1139,6 +1142,7 @@ code {
 .preview-biometric img,
 .preview-hotel-desktop img,
 .preview-hardwarepro img,
+.preview-footwear-desktop img,
 .preview-medical img,
 .preview-labs img {
   object-fit: contain;

@@ -1,0 +1,354 @@
+/* ========================================================
+   Smart Footwear Shop Manager — Desktop POS Styles
+   Shivshambhu Software
+   ======================================================== */
+
+.footwear-desktop-page .section,
+.footwear-desktop-page .fd-hero {
+  scroll-margin-top: calc(var(--header-h) + env(safe-area-inset-top));
+}
+
+/* Desktop Hero Section */
+.fd-hero {
+  padding: 3.5rem 0 3rem;
+  background:
+    radial-gradient(900px 460px at 50% 0%, rgba(124, 58, 237, 0.09), transparent 70%),
+    radial-gradient(600px 320px at 88% 20%, rgba(30, 58, 138, 0.08), transparent 60%),
+    linear-gradient(180deg, #f5f3ff 0%, #ffffff 48%, #f8fafc 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fd-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  gap: 2.5rem 3rem;
+  align-items: center;
+}
+
+.fd-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.95rem;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 9999px;
+  color: #5b21b6;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.85rem;
+  align-self: flex-start;
+}
+
+.fd-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #7c3aed;
+  box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.7);
+  animation: pulseViolet 2s infinite;
+}
+
+@keyframes pulseViolet {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 7px rgba(124, 58, 237, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0);
+  }
+}
+
+.fd-hero h1 {
+  font-size: clamp(2rem, 3.8vw, 2.8rem);
+  line-height: 1.15;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.fd-hero h1 span {
+  color: #6d28d9;
+}
+
+.fd-kicker {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: #5b21b6;
+  margin: 0 0 0.95rem;
+}
+
+.fd-hero .lede {
+  font-size: 0.99rem;
+  line-height: 1.62;
+  color: #475569;
+  max-width: 56ch;
+  margin-bottom: 1.25rem;
+}
+
+.fd-spec-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+}
+
+.fd-spec-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.75rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.fd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.fd-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.65rem;
+  margin-top: 0.35rem;
+}
+
+.fd-jumps a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #cbd5e1;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-decoration: none;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+
+.fd-jumps a:hover {
+  background: #ffffff;
+  border-color: #7c3aed;
+  color: #6d28d9;
+  transform: translateY(-1px);
+}
+
+/* Desktop Window Frame */
+.fd-stage {
+  margin: 0;
+  position: relative;
+}
+
+.fd-window-frame {
+  background: #0c1f4a;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 56px -10px rgba(15, 23, 42, 0.35), 0 0 0 1px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fd-window-frame:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 30px 68px -10px rgba(15, 23, 42, 0.42);
+}
+
+.fd-window-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 0.95rem;
+  background: #0a1636;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.fd-window-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.fd-window-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: block;
+}
+
+.fd-dot-red    { background: #ef4444; }
+.fd-dot-yellow { background: #f59e0b; }
+.fd-dot-green  { background: #10b981; }
+
+.fd-window-title {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  letter-spacing: 0.02em;
+}
+
+.fd-window-status {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.18);
+  padding: 0.18rem 0.55rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.fd-window-screen {
+  position: relative;
+  overflow: hidden;
+  background: #091320;
+  display: flex;
+}
+
+.fd-window-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.fd-stage-caption {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  color: #64748b;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Desktop Screenshots Grid (2x2) */
+.fd-screens-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.85rem;
+  margin-top: 2.5rem;
+}
+
+.fd-screen-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fd-screen-card:hover {
+  transform: translateY(-4px);
+  border-color: #7c3aed;
+  box-shadow: 0 18px 38px rgba(124, 58, 237, 0.14);
+}
+
+.fd-screen-media {
+  background: #0c1f4a;
+  border-bottom: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.fd-screen-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.fd-screen-card:hover .fd-screen-media img {
+  transform: scale(1.02);
+}
+
+.fd-screen-body {
+  padding: 1.35rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Cross-Platform Companion Banner inside Download Section */
+.fd-companion-box {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%);
+  border: 1.5px solid #c4b5fd;
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
+  gap: 2rem;
+  align-items: center;
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.08);
+}
+
+.fd-companion-copy h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0.5rem 0 0.5rem;
+}
+
+.fd-companion-copy p {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #475569;
+  margin: 0 0 1.15rem;
+}
+
+.fd-companion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.fd-companion-thumb {
+  background: #0c1f4a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.16);
+}
+
+.fd-companion-thumb img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .fd-hero-grid,
+  .fd-screens-grid,
+  .fd-companion-box {
+    grid-template-columns: 1fr;
+  }
+  .fd-hero-copy {
+    text-align: center;
+  }
+  .fd-badge-pill {
+    align-self: center;
+  }
+  .fd-spec-chips,
+  .fd-actions,
+  .fd-jumps {
+    justify-content: center;
+  }
+}
